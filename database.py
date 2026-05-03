@@ -1,7 +1,6 @@
-
-from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
+from sqlalchemy import create_engine
 
-db_url = "postgresql://postgres:12345678@localhost:5432/telusko"
-engine = create_engine(db_url)
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
+db_url="mysql+mysqlconnector://root:root@localhost:3306/fastapi"
+engine=create_engine(db_url)
+session=sessionmaker(autocommit=False,autoflush=False,bind=engine)
